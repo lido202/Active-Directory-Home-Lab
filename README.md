@@ -87,8 +87,8 @@ Investigated a missing automatic IT network drive using `gpresult`, `net use`, m
 Reviewed a conflict in account lockout policies, checked the GPO link order, refreshed policy, verified the effective domain values in PowerShell, reproduced a lockout, and identified the security event in Event Viewer.
 Help Desk documentation (simulated cases)
 The following are practice case records written from my lab troubleshooting. I have not yet built a separate ticketing-system lab, and these are not production tickets.
-HD-001 — Account lockout
-HD-002 — Missing mapped network drive
+ [HD-001: Account Lockout](HD-001-Account-Lockout.md) — Account lockout 
+[HD-002: Drive Mapping](HD-002-Drive-Mapping.md) — Missing mapped network drive 
 Verification and next steps
 Confirm that the HR share directly targets C:\SharedFolders\HR. The initial share and its test file show an HR subfolder within a parent share; the selected images document that test, not final verification for every share.
 Capture a current client domain-membership screen or `whoami` for a fictional domain account, and client-side mapped-drive and post-unlock login verification.
