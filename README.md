@@ -16,7 +16,7 @@ Project walkthrough: 20 screenshots
 Lab infrastructure and domain services
 01. VirtualBox lab environment
 I created separate Windows Server 2025 and Windows 11 virtual machines using Oracle VirtualBox. The server VM is configured with 8 GB RAM, two virtual processors, and a NAT adapter. This screenshot establishes the virtual lab infrastructure before the guests are started.
-![VirtualBox lab environment](screenshots/01_VirtualBox_Lab_Environment.png)
+![VirtualBox lab environment](01_VirtualBox_Lab_Environment.png)
 02. Active Directory Domain Services installation
 I installed the Active Directory Domain Services (AD DS) role on DC01 through Server Manager. The installation succeeded, and Server Manager prompted me to promote the server to a domain controller. Installing the role prepares the server for centralized identity and directory services.
 ![Active Directory Domain Services installation](screenshots/02_AD_DS_Role_Installation_Success.png)
