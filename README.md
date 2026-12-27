@@ -33,7 +33,7 @@ I verified TCP connectivity to DNS port 53 on DC01 and successfully queried dc01
 Active Directory user and group management
 06. Department organizational units (OUs)
 I created organizational units for IT, HR, Finance, Sales, and Workstations in Active Directory Users and Computers. This structure simulates a small organization and allows policies and directory management to be targeted appropriately.
-![Department organizational units (OUs)](screenshots/06_Department_Organizational_Units.png)
+![Department organizational units (OUs)](06_Department_Organizational_Units.png)
 07. User and security group membership
 I created a fictional Lab User and added the account to the IT Support security group. The Members tab verifies the assignment. Managing access through security groups makes permissions easier to administer than assigning them individually.
 ![User and security group membership](07_IT_Support_Group_Membership.png)
